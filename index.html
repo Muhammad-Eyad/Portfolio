@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Eyad Atif | CS Student & Aspiring Network Engineer</title>
+  <meta name="description" content="Portfolio of Muhammad Eyad Atif, a computer science student and aspiring network engineer based in Karachi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="logo"><span class="prompt">&gt;</span> eyad<span class="blink">_</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="mono eyebrow">$ whoami</p>
+      <h1>Muhammad Eyad Atif</h1>
+      <p class="tagline">
+        CS student and aspiring <span class="accent typed" data-words='["network engineer","problem solver","lifelong learner"]'>network engineer</span>
+      </p>
+      <p class="lead">
+        I'm a Computer Science student in Karachi who loves understanding how data moves across networks, from the cables to the protocols to the apps on top.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="terminal" aria-hidden="true">
+        <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">ping eyad.dev</span></div>
+        <pre class="mono">64 bytes from eyad: icmp_seq=1 ttl=64 time=0.1 ms
+status: open to internships &amp; learning opportunities</pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span class="mono accent">01.</span> About &amp; Education</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm pursuing a Bachelor of Science in Computer Science (BSCS) and I'm steadily building towards a career in network engineering. I enjoy hands-on labs, breaking things in a safe environment, and then figuring out how to fix them.
+          </p>
+          <p>
+            I'm based in Karachi and comfortable communicating in both English and Urdu. Outside of academics, I play table tennis, which has taught me patience, quick reflexes and the value of consistent practice.
+          </p>
+        </div>
+        <div class="card edu">
+          <h3>Education</h3>
+          <p class="mono small accent">BSCS, Computer Science</p>
+          <p class="muted small">Relevant coursework</p>
+          <ul class="chips">
+            <li>Database Management Systems</li>
+            <li>Design &amp; Analysis of Algorithms</li>
+            <li>Digital Logic Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2 class="section-title"><span class="mono accent">02.</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Networking</h3>
+          <ul class="chips">
+            <li>TCP/IP</li><li>Subnetting</li><li>Routing &amp; Switching</li><li>VLANs</li><li>DNS &amp; DHCP</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li>Cisco Packet Tracer</li><li>Wireshark</li><li>Linux CLI</li><li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Programming</h3>
+          <ul class="chips">
+            <li>Python</li><li>C / C++</li><li>SQL</li><li>HTML &amp; CSS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span class="mono accent">03.</span> Projects</h2>
+      <div class="projects-grid">
+        <article class="card project">
+          <p class="mono small accent">Networking Lab</p>
+          <h3>Campus Network Simulation</h3>
+          <p>Designed a multi-VLAN campus network with inter-VLAN routing, DHCP and basic ACLs, simulated in Cisco Packet Tracer.</p>
+          <ul class="chips"><li>Packet Tracer</li><li>VLAN</li><li>ACL</li></ul>
+          
+        </article>
+        <article class="card project">
+          <p class="mono small accent">Database</p>
+          <h3>Database Management Project</h3>
+          <p>Designed a relational schema with normalized tables and wrote queries for a small management system.</p>
+          <ul class="chips"><li>SQL</li><li>ER Diagrams</li></ul>
+          
+        </article>
+        <article class="card project">
+          <p class="mono small accent">Python</p>
+          <h3>Network Utility Script</h3>
+          <p>A small Python tool that scans a subnet and reports which hosts are reachable.</p>
+          <ul class="chips"><li>Python</li><li>Sockets</li></ul>
+          
+        </article>
+      </div>
+      <p class="muted small note">Tip: replace these sample projects and links with your own in <code>index.html</code>.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <h2 class="section-title"><span class="mono accent">04.</span> Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p class="lead">Interested in working together, or just want to talk networks? My inbox is open.</p>
+          <ul class="socials">
+            <li><a href="mailto:eyadatif2006@gmail.com">eyadatif2006@gmail.com</a></li>
+            <li><a href="https://github.com/Muhammad-Eyad" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/muhammad-eyad-atif-b45a3a326/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form class="card form" id="contact-form" action="https://formspree.io/f/myejdwlw" method="POST" novalidate>
+          <label>Name
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+          <label>Email
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono small">&copy; <span id="year"></span> Muhammad Eyad Atif &middot; Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+span id="year"></span> Muhammad Eyad Atif &middot; Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+html>
+ml>
